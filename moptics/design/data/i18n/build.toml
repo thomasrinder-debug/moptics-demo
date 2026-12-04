@@ -1,0 +1,22 @@
+# Meldungen beim Bau des Rechenmodells (moptics/design/build.py).
+# Je Schlüssel de und en; Begriffe nach glossar.toml.
+
+[build.na_ep_invalid]
+de = "NA: Eintrittspupille im Unendlichen oder im Objekt; Aperturtyp EPD verwenden."
+en = "NA: the {g:entrance_pupil} is at infinity or in the object. Use aperture type EPD."
+
+[build.na_range]
+de = "NA muss zwischen 0 und n des Objektraums liegen."
+en = "NA must lie between 0 and n of the object space."
+
+[build.paraxial_failed]
+de = "Paraxialrechnung: {error}"
+en = "Paraxial calculation: {error}"
+
+[build.afocal]
+de = "System ist afokal (C ≈ 0). Afokalen Bildraum einschalten?"
+en = "The system is afocal (C ≈ 0). Switch on afocal image space?"
+
+[build.aperture_not_applicable]
+de = "Aperturtyp {type} ist hier nicht anwendbar."
+en = "Aperture type {type} cannot be used here."

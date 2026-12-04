@@ -1,0 +1,34 @@
+# Meldungen und Texte der Analysen (moptics/design/analyses.py).
+# Je Schlüssel de und en; Begriffe nach glossar.toml.
+
+[analyses.no_characteristics]
+de = "Keine Kenngrößen, keine Strahlen."
+en = "No paraxial data, no rays."
+
+[analyses.aiming_needs_kern]
+de = "Strahlzielung braucht den Kern (K3); gerechnet wird ohne Strahlzielung."
+en = "Ray aiming needs the computing core (K3). Rays are traced without ray aiming."
+
+[analyses.failed]
+de = "Analysen: {error}"
+en = "Analyses: {error}"
+
+[analyses.extra_failed]
+de = "{name}: {error}"
+en = "{name}: {error}"
+
+[analyses.name.distortion]
+de = "Verzeichnung"
+en = "Distortion"
+
+[analyses.name.axial_color]
+de = "Farblängsfehler"
+en = "Axial colour"
+
+[analyses.name.coefficients]
+de = "Koeffizienten"
+en = "Coefficients"
+
+[analyses.reference_centroid]
+de = "Schwerpunkt"
+en = "centroid"

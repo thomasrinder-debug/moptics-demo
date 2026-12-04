@@ -1,0 +1,97 @@
+﻿moptics Designer Demo
+Copyright (c) 2026 Prof. Dr.-Ing. Thomas Rinder, HAW Kiel
+Alle Rechte vorbehalten. All rights reserved.
+
+English version below.
+
+===========================================================================
+LIZENZ (DEUTSCH)
+===========================================================================
+
+1. Gegenstand. Diese Lizenz gilt für die moptics Designer Demo: Programm,
+   Quelltext, mitgelieferte Binärdateien (darunter moptics/_kern.pyd),
+   Beispiele und Dokumentation („die Software“). Die Software ist
+   urheberrechtlich geschützt. Alle Rechte liegen beim Autor.
+
+2. Kostenlose Nutzung. Sie dürfen die Software kostenlos ansehen,
+   installieren und ausführen, für private, schulische, studentische,
+   wissenschaftliche und berufliche Zwecke. Ergebnisse, die Sie mit der
+   Software erzielen (Rechnungen, Diagramme, eigene Systemdateien), gehören
+   Ihnen.
+
+3. Nicht erlaubt ist ohne vorherige schriftliche Zustimmung des Autors:
+   a) die Software oder Teile davon zu verändern, zu bearbeiten, zu
+      übersetzen oder in andere Software zu übernehmen;
+   b) die Software, ganz oder in Teilen, verändert oder unverändert
+      weiterzugeben, zu veröffentlichen, zu vermieten oder zu verkaufen.
+      Ein Hinweis oder Link auf die Bezugsquelle ist erlaubt;
+   c) die Binärdateien zurückzuentwickeln, zu dekompilieren oder zu
+      disassemblieren, soweit das Gesetz es nicht ausdrücklich erlaubt;
+   d) Begrenzungen der Demo zu umgehen oder zu entfernen.
+
+4. Daten und Bibliotheken anderer. Die mitgelieferten Glaskataloge
+   (moptics/data/glass) sind Daten der Glashersteller und nicht Gegenstand
+   dieser Lizenz. Das Installationsprogramm enthält Bibliotheken anderer
+   Autoren (unter anderem Python, Qt for Python/PySide6, NumPy, SciPy,
+   Matplotlib, VTK, PyVista). Für sie gelten ausschließlich deren eigene
+   Lizenzen; diese Lizenz schränkt sie nicht ein.
+
+5. Gewährleistung und Haftung. Die Software wird kostenlos und ohne Gewähr
+   überlassen, insbesondere ohne Gewähr für Richtigkeit der Ergebnisse und
+   Eignung für einen bestimmten Zweck. Der Autor haftet nur für Vorsatz und
+   grobe Fahrlässigkeit. Die Haftung für Schäden aus der Verletzung des
+   Lebens, des Körpers oder der Gesundheit und nach dem
+   Produkthaftungsgesetz bleibt unberührt.
+
+6. Ende. Wer gegen diese Lizenz verstößt, verliert das Recht zur Nutzung.
+
+7. Recht. Es gilt das Recht der Bundesrepublik Deutschland. Weicht die
+   englische Fassung von der deutschen ab, gilt die deutsche.
+
+Kontakt für Zustimmungen und Fragen: thomas.rinder@haw-kiel.de
+
+===========================================================================
+LICENSE (ENGLISH)
+===========================================================================
+
+1. Subject. This license applies to the moptics Designer Demo: program,
+   source code, included binary files (including moptics/_kern.pyd),
+   examples and documentation ("the Software"). The Software is protected
+   by copyright. All rights are reserved by the author.
+
+2. Free use. You may view, install and run the Software free of charge,
+   for private, school, student, academic and professional purposes.
+   Results you obtain with the Software (calculations, plots, your own
+   system files) belong to you.
+
+3. Without the author's prior written consent you may not:
+   a) modify, adapt or translate the Software or any part of it, or
+      incorporate it into other software;
+   b) distribute, publish, rent or sell the Software, in whole or in part,
+      modified or unmodified. A reference or link to the official source is
+      permitted;
+   c) reverse engineer, decompile or disassemble the binary files, except
+      where expressly permitted by law;
+   d) circumvent or remove the limitations of the demo.
+
+4. Third-party data and libraries. The included glass catalogues
+   (moptics/data/glass) are data of the glass manufacturers and are not
+   covered by this license. The installer contains libraries by other
+   authors (among others Python, Qt for Python/PySide6, NumPy, SciPy,
+   Matplotlib, VTK, PyVista). They are governed solely by their own
+   licenses; this license does not restrict them.
+
+5. Warranty and liability. The Software is provided free of charge and
+   without warranty, in particular without warranty that results are
+   correct or that it is fit for a particular purpose. The author is liable
+   only for intent and gross negligence. Liability for injury to life, body
+   or health and under the German Product Liability Act remains unaffected.
+
+6. Termination. Any breach of this license ends your right to use the
+   Software.
+
+7. Governing law. The law of the Federal Republic of Germany applies. If
+   the English version differs from the German version, the German version
+   prevails.
+
+Contact for permissions and questions: thomas.rinder@haw-kiel.de

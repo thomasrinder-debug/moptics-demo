@@ -1,0 +1,130 @@
+# Berichte (moptics/design/reports.py): Systemdaten-Bericht und
+# Plausibilitätsprüfung. Je Schlüssel de und en; Begriffe nach glossar.toml.
+
+# --- Aperturtyp --------------------------------------------------------------
+[reports.aperture.EPD]
+de = "Durchmesser der Eintrittspupille"
+en = "Entrance pupil diameter"
+
+[reports.aperture.FLOAT]
+de = "Blende bestimmt die Öffnung"
+en = "Stop determines the aperture"
+
+[reports.aperture.FNUM]
+de = "Blendenzahl bildseitig"
+en = "Image-space {g:f_number}"
+
+[reports.aperture.NA]
+de = "Numerische Apertur objektseitig"
+en = "Object-space {g:numerical_aperture}"
+
+# --- Systemdaten -------------------------------------------------------------
+[reports.aperture_value]
+de = "{text} = {value}"
+en = "{text} = {value}"
+
+[reports.label.aperture]
+de = "Apertur"
+en = "Aperture"
+
+[reports.label.fields]
+de = "Felder"
+en = "Fields"
+
+[reports.label.wavelengths]
+de = "Wellenlängen"
+en = "Wavelengths"
+
+[reports.wavelength_primary]
+de = "{value} nm (Haupt)"
+en = "{value} nm (primary)"
+
+[reports.wavelength]
+de = "{value} nm"
+en = "{value} nm"
+
+[reports.label.ray_aiming]
+de = "Strahlzielung"
+en = "Ray aiming"
+
+[reports.ray_aiming.chief]
+de = "Hauptstrahl auf die Blendenmitte"
+en = "Chief ray to the centre of the stop"
+
+[reports.ray_aiming.off]
+de = "aus"
+en = "off"
+
+[reports.label.catalogs]
+de = "Glaskataloge"
+en = "Glass catalogues"
+
+[reports.label.angular_magnification]
+de = "Winkelvergrößerung Γ"
+en = "Angular magnification Γ"
+
+[reports.label.focal_length]
+de = "Brennweite f′"
+en = "Focal length f′"
+
+[reports.label.back_focal]
+de = "Schnittweite s′F′"
+en = "Back focal distance s′F′"
+
+[reports.label.f_number]
+de = "Blendenzahl k"
+en = "f-number k"
+
+[reports.label.entrance_pupil]
+de = "Eintrittspupille Ø"
+en = "Entrance pupil Ø"
+
+[reports.label.exit_pupil]
+de = "Austrittspupille Ø"
+en = "Exit pupil Ø"
+
+[reports.label.build_length]
+de = "Baulänge Fläche 1 bis Bild"
+en = "Total length from surface 1 to image"
+
+# --- Verkippung je Zeile -----------------------------------------------------
+[reports.tilt_before]
+de = "vor: {text}"
+en = "before: {text}"
+
+[reports.tilt_after]
+de = "nach: {text}"
+en = "after: {text}"
+
+# --- Prüfung -----------------------------------------------------------------
+[reports.check.negative_glass]
+de = "Fläche {surface}: negative Dicke im Glas ({t:.3f} mm)."
+en = "Surface {surface}: negative thickness in glass ({t:.3f} mm)."
+
+[reports.check.negative_air]
+de = "Fläche {surface}: negativer Luftabstand ({t:.3f} mm); gewollt?"
+en = "Surface {surface}: negative air space ({t:.3f} mm). Is this intended?"
+
+[reports.check.center_thin]
+de = "Fläche {surface}: Mittendicke {t:.3f} mm < {min:g} mm."
+en = "Surface {surface}: {g:center_thickness} {t:.3f} mm < {min:g} mm."
+
+[reports.check.sd_too_large]
+de = "Fläche {surface}: Halbdurchmesser {h:.2f} mm größer als die Kugel."
+en = "Surface {surface}: {g:semi_diameter} {h:.2f} mm is larger than the sphere."
+
+[reports.check.edge_thin]
+de = "Linse ab Fläche {surface}: Randdicke {e:.3f} mm bei h = {h:.2f} mm (< {min:g} mm)."
+en = "Lens from surface {surface}: {g:edge_thickness} {e:.3f} mm at h = {h:.2f} mm (< {min:g} mm)."
+
+[reports.check.rays_lost]
+de = "Feld {field:.2f}: {lost} von {total} Strahlen erreichen das Bild nicht (Vignettierung oder Totalreflexion)."
+en = "Field {field:.2f}: {lost} of {total} rays do not reach the image (vignetting or total internal reflection)."
+
+[reports.check.fno_low]
+de = "Blendenzahl {fno:.2f} < 1: paraxiale Näherung trägt kaum noch."
+en = "{g:f_number} {fno:.2f} < 1: the paraxial approximation hardly holds."
+
+[reports.check.none]
+de = "Keine Auffälligkeiten gefunden."
+en = "No problems found."

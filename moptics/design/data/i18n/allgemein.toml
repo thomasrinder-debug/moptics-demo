@@ -1,0 +1,22 @@
+# Allgemeine Texte (Stufen, Eingaben). Je Schlüssel de und en.
+# Regeln: Glossarbegriffe ({g:id}), kurze Sätze, Sie-Form.
+
+[level.error]
+de = "Fehler"
+en = "Error"
+
+[level.warning]
+de = "Warnung"
+en = "Warning"
+
+[level.note]
+de = "Hinweis"
+en = "Note"
+
+[input.not_a_number]
+de = "Keine Zahl: {text}."
+en = "Not a number: {text}."
+
+[input.two_separators]
+de = "„{text}“: Bitte nur ein Dezimalzeichen (Komma oder Punkt), keine Tausendertrennung."
+en = "“{text}”: Please use one decimal separator only (comma or point), no thousands separator."

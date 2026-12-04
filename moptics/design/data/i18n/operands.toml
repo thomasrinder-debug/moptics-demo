@@ -1,0 +1,106 @@
+# Strahloperanden und Parameterkurve (moptics/design/operands.py,
+# universal.py). Je Schlüssel de und en.
+
+[operands.REAX]
+de = "REAX: Auftreffpunkt x (lokal)"
+en = "REAX: ray intercept x (local)"
+
+[operands.REAY]
+de = "REAY: Auftreffpunkt y (lokal)"
+en = "REAY: ray intercept y (local)"
+
+[operands.REAZ]
+de = "REAZ: Auftreffpunkt z (lokal)"
+en = "REAZ: ray intercept z (local)"
+
+[operands.REAR]
+de = "REAR: Abstand des Auftreffpunkts von der Achse"
+en = "REAR: radial ray intercept"
+
+[operands.RAID]
+de = "RAID: Einfallswinkel an der Fläche"
+en = "RAID: angle of incidence at the surface"
+
+[operands.RANG]
+de = "RANG: Winkel zur z-Achse hinter der Fläche"
+en = "RANG: ray angle to the z axis after the surface"
+
+[operands.RAGA]
+de = "RAGA: globaler Richtungskosinus x"
+en = "RAGA: global direction cosine x"
+
+[operands.RAGB]
+de = "RAGB: globaler Richtungskosinus y"
+en = "RAGB: global direction cosine y"
+
+[operands.RAGC]
+de = "RAGC: globaler Richtungskosinus z"
+en = "RAGC: global direction cosine z"
+
+[operands.DEFL]
+de = "Ablenkung (Winkel zwischen Start- und Austrittsrichtung)"
+en = "Deviation (angle between initial and exit direction)"
+
+[operands.EFFL]
+de = "EFFL: Brennweite f′"
+en = "EFFL: effective focal length"
+
+[operands.no_model]
+de = "Kein Rechenmodell (Fehler im System)."
+en = "No optical model (errors in the system)."
+
+[operands.wave_range]
+de = "Wellenlänge {wave} gibt es nicht."
+en = "Wavelength {wave} does not exist."
+
+[operands.surface_range]
+de = "Fläche {surface} gibt es nicht."
+en = "Surface {surface} does not exist."
+
+[operands.unknown]
+de = "Unbekannter Operand {name}."
+en = "Unknown operand {name}."
+
+[operands.launch_failed]
+de = "Strahl lässt sich nicht starten (Strahlzielung gescheitert)."
+en = "Ray cannot be launched (ray aiming failed)."
+
+[operands.ray_failed]
+de = "Strahl abgebrochen."
+en = "Ray failed."
+
+[operands.no_focal]
+de = "Keine Brennweite (afokal oder Paraxialrechnung gescheitert)."
+en = "No focal length (afocal or paraxial calculation failed)."
+
+[universal.unknown_parameter]
+de = "Unbekannte Größe {name}."
+en = "Unknown parameter {name}."
+
+[universal.label_field]
+de = "Feld {n}"
+en = "Field {n}"
+
+[universal.label_wavelength]
+de = "Wellenlänge {n} / µm"
+en = "Wavelength {n} / µm"
+
+[universal.steps]
+de = "Mindestens 2 Schritte."
+en = "At least 2 steps are required."
+
+[universal.build_failed]
+de = "System nicht rechenbar: {text}"
+en = "System cannot be evaluated: {text}"
+
+[operands.kind_value]
+de = "Wert (Tilt/Decenter)"
+en = "Value (tilt/decenter)"
+
+[optimize_py.no_global]
+de = "Die globale Suche kennt keine Strahloperanden und keine Kippungen als Variable; bitte lokal optimieren."
+en = "Global search supports neither ray operands nor tilts as variables; please optimize locally."
+
+[optimize_py.note]
+de = "Optimiert in Python (Strahloperanden oder Kippungen als Variable); langsamer als der Kern."
+en = "Optimized in Python (ray operands or tilts as variables); slower than the kernel."

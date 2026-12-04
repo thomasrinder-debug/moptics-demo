@@ -1,0 +1,6 @@
+# Strahlen außerhalb des Halbdurchmessers (moptics/design/sd_check.py).
+# Je Schlüssel de und en.
+
+[sd_check.outside]
+de = "Fläche {row}: Strahlen bis {height} mm Höhe, {excess} mm außerhalb des {g:semi_diameter}s {sd} mm (Feld {field}). Der {g:semi_diameter} beschneidet keine Strahlen; zum Abschneiden eine {g:surface_aperture} setzen, sonst den {g:semi_diameter} vergrößern."
+en = "Surface {row}: rays up to {height} mm high, {excess} mm outside the {g:semi_diameter} {sd} mm (field {field}). The {g:semi_diameter} does not clip rays; set a {g:surface_aperture} to clip them, otherwise enlarge the {g:semi_diameter}."

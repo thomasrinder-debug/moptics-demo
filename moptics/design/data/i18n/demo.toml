@@ -1,0 +1,13 @@
+# Meldungen der öffentlichen Demo (moptics._profil.PROFIL = "demo")
+
+[demo.limit]
+de = "Die Demo von moptics rechnet mit höchstens {n} Flächen (ohne Objekt und Bild; Coordinate Breaks zählen mit). Eine weitere Fläche lässt sich nicht einfügen."
+en = "The moptics demo is limited to {n} surfaces (not counting object and image; coordinate breaks count). No further surface can be added."
+
+[demo.read_only]
+de = "Nur lesen: Dieses System hat {count} Flächen, die Demo erlaubt höchstens {n}. Es lässt sich als Tabelle ansehen, aber nicht rechnen, ändern oder speichern."
+en = "Read only: this system has {count} surfaces, the demo allows at most {n}. You can view its table, but not analyse, change or save it."
+
+[demo.save]
+de = "Systeme mit mehr als {n} Flächen lassen sich in der Demo nicht speichern."
+en = "Systems with more than {n} surfaces cannot be saved in the demo."

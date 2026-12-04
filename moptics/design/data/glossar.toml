@@ -1,0 +1,373 @@
+# Glossar des moptics Designer: einzige Quelle der Fachbegriffe
+# (GUI_KONZEPT B.15.7, Entscheidungen B.15.10).
+#
+# de       Deutsch nach DIN 1335 und TOL-Skript
+# en       Englisch nach ISO (ISO 10110, ISO 9334, ISO 517 u. a.); bei
+#          Widerspruch gilt ISO, nicht Zemax
+# zemax    Zemax-Wort, nur wenn es vom englischen Begriff abweicht; erscheint
+#          höchstens als Hinweis in der Hilfe
+# zeichen  Formelzeichen nach DIN 1335 / Skript
+# iso      Norm und Abschnitt, sobald am Normtext geprüft; "" = noch offen;
+#          "kein" = es gibt keinen ISO-Begriff (dann gilt Zemax)
+# nicht    Wörter, die in Texten der Sprache nicht vorkommen dürfen
+#          (Mischformen, Synonyme); der Test tests/test_i18n.py prüft das
+# skript   Label im TOL-Skript
+#
+# Schreibregeln: nur Begriffe aus diesem Glossar; keine Mischformen
+# („Surface-Daten“); kurze Sätze; Hinweise erst Befund, dann Handlung in
+# der Sie-Form; Knöpfe im Infinitiv; Einheiten mit Leerzeichen (10 mm).
+#
+# Vorbehalt (3.12.2026): Die ISO-Normtexte lagen beim Anlegen nicht vor.
+# Die englischen Begriffe sind Vorschläge, bis "iso" ausgefüllt ist.
+
+[f_number]
+de = "Blendenzahl"
+en = "f-number"
+zemax = "F/#"
+zeichen = "k"
+iso = ""
+skript = "sec:Pupillen"
+nicht.de = ["F-Zahl", "Öffnungszahl", "F-Nummer"]
+nicht.en = ["F-Number", "F number"]
+
+[working_f_number]
+de = "wirksame Blendenzahl"
+en = "working f-number"
+zemax = "Working F/#"
+iso = ""
+
+[numerical_aperture]
+de = "numerische Apertur"
+en = "numerical aperture"
+zeichen = "NA"
+iso = ""
+
+[entrance_pupil]
+de = "Eintrittspupille"
+en = "entrance pupil"
+zeichen = "D_EP"
+iso = ""
+skript = "sec:Pupillen"
+nicht.de = ["Entrance-Pupille", "Eingangspupille"]
+
+[entrance_pupil_diameter]
+de = "Durchmesser der Eintrittspupille"
+en = "entrance pupil diameter"
+iso = ""
+
+[exit_pupil]
+de = "Austrittspupille"
+en = "exit pupil"
+iso = ""
+skript = "sec:Pupillen"
+nicht.de = ["Ausgangspupille"]
+
+[aperture_stop]
+de = "Aperturblende"
+en = "aperture stop"
+zemax = "Stop"
+iso = ""
+skript = "sec:Blenden"
+
+[stop]
+de = "Blende"
+en = "stop"
+iso = ""
+
+[chief_ray]
+de = "Hauptstrahl"
+en = "chief ray"
+iso = ""
+nicht.de = ["Chief-Strahl"]
+
+[marginal_ray]
+de = "Randstrahl"
+en = "marginal ray"
+iso = ""
+nicht.de = ["Marginalstrahl"]
+
+[focal_length]
+de = "Brennweite"
+en = "focal length"
+zemax = "Effective Focal Length"
+zeichen = "f′"
+iso = ""
+skript = "sec:Matrizen"
+
+[back_focal]
+de = "bildseitige Brennpunktschnittweite"
+en = "back focal distance"
+zemax = "Back Focal Length"
+zeichen = "s_AF′"
+iso = ""
+nicht.de = ["Back-Fokus"]
+
+[front_focal]
+de = "objektseitige Brennpunktschnittweite"
+en = "front focal distance"
+zemax = "Front Focal Length"
+zeichen = "s_EF"
+iso = ""
+
+[principal_plane]
+de = "Hauptebene"
+en = "principal plane"
+zeichen = "H, H′"
+iso = ""
+
+[principal_point]
+de = "Hauptpunkt"
+en = "principal point"
+iso = ""
+
+[focal_point]
+de = "Brennpunkt"
+en = "focal point"
+iso = ""
+
+[semi_diameter]
+de = "Halbdurchmesser"
+en = "semi-diameter"
+zeichen = "h"
+iso = ""
+nicht.de = ["Semi-Diameter", "Halbmesser", "Semi-Durchmesser"]
+nicht.en = ["half diameter"]
+
+[surface_aperture]
+de = "Flächenapertur"
+en = "clear aperture"
+zemax = "Surface Aperture"
+iso = ""
+
+[thickness]
+de = "Dicke"
+en = "thickness"
+zeichen = "d"
+iso = ""
+skript = "sec:DIN1335"
+
+[radius]
+de = "Krümmungsradius"
+en = "radius of curvature"
+zemax = "Radius"
+zeichen = "r"
+iso = ""
+
+[conic]
+de = "konische Konstante"
+en = "conic constant"
+zemax = "Conic"
+zeichen = "K"
+iso = ""
+
+[surface]
+de = "Fläche"
+en = "surface"
+iso = ""
+nicht.de = ["Surface"]
+
+[object]
+de = "Objekt"
+en = "object"
+iso = ""
+
+[image]
+de = "Bild"
+en = "image"
+iso = ""
+
+[image_plane]
+de = "Bildebene"
+en = "image plane"
+iso = ""
+
+[coordinate_break]
+de = "Koordinatenbruch"
+en = "coordinate break"
+iso = "kein"
+nicht.de = ["Coordinate-Break-Fläche"]
+
+[mirror]
+de = "Spiegel"
+en = "mirror"
+iso = ""
+
+[tilt]
+de = "Kippung"
+en = "tilt"
+iso = ""
+
+[decenter]
+de = "Dezentrierung"
+en = "decenter"
+iso = ""
+
+[field]
+de = "Feld"
+en = "field"
+iso = ""
+
+[field_angle]
+de = "Feldwinkel"
+en = "field angle"
+zemax = "Angle"
+zeichen = "σ"
+iso = ""
+
+[object_height]
+de = "Objekthöhe"
+en = "object height"
+zeichen = "y"
+iso = ""
+
+[wavelength]
+de = "Wellenlänge"
+en = "wavelength"
+zeichen = "λ"
+iso = ""
+
+[primary_wavelength]
+de = "Hauptwellenlänge"
+en = "primary wavelength"
+iso = ""
+
+[glass]
+de = "Glas"
+en = "glass"
+zemax = "Material"
+iso = ""
+
+[refractive_index]
+de = "Brechzahl"
+en = "refractive index"
+zeichen = "n"
+iso = ""
+nicht.de = ["Brechungsindex"]
+
+[abbe_number]
+de = "Abbe-Zahl"
+en = "Abbe number"
+zeichen = "ν"
+iso = ""
+
+[spot_diagram]
+de = "Spotdiagramm"
+en = "spot diagram"
+iso = ""
+
+[ray_fan]
+de = "Querabweichungskurve"
+en = "transverse ray aberration curve"
+zemax = "Ray Fan"
+iso = ""
+nicht.de = ["Ray-Fan-Kurve"]
+
+[spherical]
+de = "Öffnungsfehler"
+en = "spherical aberration"
+iso = ""
+
+[coma]
+de = "Koma"
+en = "coma"
+iso = ""
+
+[astigmatism]
+de = "Astigmatismus"
+en = "astigmatism"
+iso = ""
+
+[field_curvature]
+de = "Bildfeldwölbung"
+en = "field curvature"
+iso = ""
+
+[distortion]
+de = "Verzeichnung"
+en = "distortion"
+iso = ""
+
+[lateral_color]
+de = "Farbquerfehler"
+en = "lateral colour"
+zemax = "Lateral Color"
+iso = ""
+
+[axial_color]
+de = "Farblängsfehler"
+en = "axial colour"
+zemax = "Longitudinal Color"
+iso = ""
+
+[vignetting]
+de = "Vignettierung"
+en = "vignetting"
+iso = ""
+
+[tir]
+de = "Totalreflexion"
+en = "total internal reflection"
+zemax = "TIR"
+iso = ""
+
+[afocal]
+de = "afokal"
+en = "afocal"
+iso = ""
+
+[magnification]
+de = "Abbildungsmaßstab"
+en = "magnification"
+zeichen = "β′"
+iso = ""
+
+[angular_magnification]
+de = "Vergrößerung"
+en = "angular magnification"
+zeichen = "Γ′"
+iso = ""
+
+[solve]
+de = "Lösung"
+en = "solve"
+iso = "kein"
+
+[pickup]
+de = "Pickup"
+en = "pickup"
+iso = "kein"
+
+[variable]
+de = "Variable"
+en = "variable"
+iso = "kein"
+
+[merit_function]
+de = "Zielfunktion"
+en = "merit function"
+iso = "kein"
+
+[ray_aiming]
+de = "Strahlzielung"
+en = "ray aiming"
+iso = "kein"
+
+[edge_thickness]
+de = "Randdicke"
+en = "edge thickness"
+iso = ""
+
+[center_thickness]
+de = "Mittendicke"
+en = "centre thickness"
+iso = ""
+
+[lens_data_editor]
+de = "Linsendaten-Editor"
+en = "lens data editor"
+iso = "kein"
+
+[system_data]
+de = "Systemdaten"
+en = "system data"
+iso = "kein"

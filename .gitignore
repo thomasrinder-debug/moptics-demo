@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+examples/out/
+*.egg-info/
+.pytest_cache/
+benchmark/out/
+dist/
+moptics/_kern*.so
+packaging/build/

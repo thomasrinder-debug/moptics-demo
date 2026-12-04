@@ -1,0 +1,16 @@
+# Eigene Build-Umgebung für das Windows-Paket (build_release.ps1 legt sie an).
+# Versionen wie in der Entwicklungs-.venv vom 3.12.2026. PySide6-Essentials
+# statt PySide6: Addons, WebEngine und Pdf braucht der Designer nicht
+# (spart rund 500 MB in der venv und hält sie sicher aus dem Paket).
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+PySide6-Essentials==6.12.1
+shiboken6==6.12.1
+vtk==9.7.2
+pyvista==0.49.3
+pyvistaqt==0.14.1
+QtPy==2.4.3
+maturin==1.16.0
+pyinstaller
+pyinstaller-hooks-contrib

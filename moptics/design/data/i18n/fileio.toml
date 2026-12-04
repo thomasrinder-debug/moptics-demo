@@ -1,0 +1,22 @@
+# Lesen und Schreiben von .mdesign-Dateien (moptics/design/fileio.py).
+# Je Schlüssel de und en.
+
+[fileio.not_a_number]
+de = "Keine Zahl in der Datei: {value}."
+en = "Not a number in the file: {value}."
+
+[fileio.unknown_solve]
+de = "Unbekannte Lösung {solve}."
+en = "Unknown solve {solve}."
+
+[fileio.unknown_solve_in_file]
+de = "Unbekannte Lösung {type} in der Datei."
+en = "Unknown solve {type} in the file."
+
+[fileio.not_design_file]
+de = "Keine moptics-design-Datei."
+en = "Not a moptics design file."
+
+[fileio.newer_version]
+de = "Die Datei hat das Format {version}; dieses Programm kennt nur bis {known}. Bitte moptics aktualisieren."
+en = "The file has format {version}. This program only knows formats up to {known}. Please update moptics."

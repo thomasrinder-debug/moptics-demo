@@ -1,0 +1,55 @@
+# Werkzeuge für Spiegel und Koordinatentransformationen
+# (moptics/design/lens_tools.py). Je Schlüssel de und en.
+
+[lens_tools.fold_range]
+de = "Faltspiegel nur zwischen OBJ und IMA."
+en = "A fold mirror can only be placed between OBJ and IMA."
+
+[lens_tools.fold_needs_dummy]
+de = "Faltspiegel braucht eine plane Standardfläche in Luft ohne Tilt/Decenter (Hilfsfläche)."
+en = "A fold mirror needs a plane standard surface in air without tilt/decenter (dummy surface)."
+
+[lens_tools.fold_stop]
+de = "Die Blende kann kein Faltspiegel werden; eine Hilfsfläche einfügen."
+en = "The stop cannot become a fold mirror. Insert a dummy surface."
+
+[lens_tools.fold_axis]
+de = "Kippachse X oder Y."
+en = "Tilt axis X or Y."
+
+[lens_tools.group_range]
+de = "Gruppe nur zwischen OBJ und IMA, erste ≤ letzte."
+en = "Group only between OBJ and IMA, first ≤ last."
+
+[lens_tools.all_zero]
+de = "Alle Werte sind 0; nichts zu tun."
+en = "All values are 0. Nothing to do."
+
+[lens_tools.group_infinite]
+de = "Unendliche Dicke in der Gruppe."
+en = "Infinite thickness in the group."
+
+[lens_tools.reverse_range]
+de = "Mindestens zwei Flächen zwischen OBJ und IMA."
+en = "At least two surfaces between OBJ and IMA are needed."
+
+[lens_tools.reverse_unsupported]
+de = "Gruppen mit Coordinate Break oder Tilt/Decenter lassen sich nicht umkehren."
+en = "Groups with a coordinate break or tilt/decenter cannot be reversed."
+
+# --- Rückgängig-Schritte -----------------------------------------------------
+[lens_tools.undo.fold]
+de = "Faltspiegel einfügen"
+en = "Insert fold mirror"
+
+[lens_tools.undo.flip_following]
+de = "Folgeflächen umkehren"
+en = "Reverse following surfaces"
+
+[lens_tools.undo.tilt_decenter]
+de = "Flächen verkippen/dezentrieren"
+en = "Tilt/decenter surfaces"
+
+[lens_tools.undo.reverse]
+de = "Flächen umkehren"
+en = "Reverse surfaces"

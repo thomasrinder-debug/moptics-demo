@@ -1,0 +1,156 @@
+# Meldungen des Rechenkerns (moptics.kern.KernError, Codes aus
+# kern/ERGEBNIS_K7.md, Abschnitt „Fehlermeldungen: übersetzbar“) und
+# Strahlstatus (moptics.kern.STATUS_TEXT). Der deutsche Text folgt dem
+# Klartext des Kerns. Je Schlüssel de und en.
+
+[kern.raw]
+de = "{text}"
+en = "{text} (message from the computing core)"
+
+[kern.placement_invalid]
+de = "Fläche {surface}: Kippung/Dezentrierung ist keine endliche Zahl."
+en = "Surface {surface}: tilt/decenter is not a finite number."
+
+[kern.object_placement]
+de = "Fläche {surface}: Die erste Fläche darf kein Koordinatenbruch und nicht gekippt sein."
+en = "Surface {surface}: the first surface cannot be a coordinate break and cannot be tilted."
+
+[kern.cb_after_fold]
+de = "Fläche {surface}: Ein Koordinatenbruch hat kein after und kein fold."
+en = "Surface {surface}: a coordinate break has no after and no fold."
+
+[kern.cb_aperture]
+de = "Fläche {surface}: Ein Koordinatenbruch hat keine Apertur."
+en = "Surface {surface}: a coordinate break has no aperture."
+
+[kern.cb_media]
+de = "Fläche {surface}: Ein Koordinatenbruch trennt keine Medien (Material = das der Vorfläche)."
+en = "Surface {surface}: a coordinate break does not separate media (material = that of the previous surface)."
+
+[kern.fold_placement]
+de = "Fläche {surface}: fold und before/after nicht zusammen verwenden."
+en = "Surface {surface}: do not use fold together with before/after."
+
+[kern.no_surface]
+de = "Fläche {surface} gibt es nicht."
+en = "Surface {surface} does not exist."
+
+[kern.placement_shape]
+de = "before/after brauchen 6 Werte je Fläche, after_mode einen."
+en = "before/after need 6 values per surface, after_mode needs one."
+
+[kern.placement_order]
+de = "order muss 0 oder 1 sein, nicht {value}."
+en = "order must be 0 or 1, not {value}."
+
+[kern.after_mode]
+de = "after_mode {value} gibt es nicht (0 … 3)."
+en = "after_mode {value} does not exist (0 … 3)."
+
+[kern.fold_not_dummy]
+de = "Faltfläche muss eine ebene Dummy-Fläche (Plane) zwischen Objekt und Bild sein."
+en = "The fold surface must be a plane dummy surface (Plane) between object and image."
+
+[kern.fold_tilted]
+de = "Faltfläche darf nicht gekippt sein."
+en = "The fold surface must not be tilted."
+
+[kern.fold_legacy]
+de = "Hinter der Faltfläche steht fold=True; bitte die Zemax-Schreibweise (negative Dicken) verwenden."
+en = "A surface behind the fold surface has fold=True. Please use the Zemax notation (negative thicknesses)."
+
+[kern.fold_axis]
+de = "axis muss 'x' oder 'y' sein."
+en = "axis must be 'x' or 'y'."
+
+[kern.fold_angle]
+de = "angle muss zwischen 0 und 180 Grad liegen."
+en = "angle must lie between 0 and 180 degrees."
+
+[kern.reverse_range]
+de = "Bereich: 0 < first < last erwartet."
+en = "Range: 0 < first < last expected."
+
+[kern.reverse_unsupported]
+de = "Fläche {surface}: Spiegel, Koordinatenbrüche und Kippungen in der Gruppe werden nicht umgedreht."
+en = "Surface {surface}: mirrors, coordinate breaks and tilts in the group are not reversed."
+
+# --- Strahlstatus ------------------------------------------------------------
+[kern.status.ok]
+de = "ok"
+en = "ok"
+
+[kern.status.missed]
+de = "Fläche verfehlt"
+en = "surface missed"
+
+[kern.status.total_reflection]
+de = "Totalreflexion"
+en = "total internal reflection"
+
+[kern.status.vignetted]
+de = "vignettiert"
+en = "vignetted"
+
+[kern.status.invalid]
+de = "ungültige Zahlen"
+en = "invalid numbers"
+
+[kern.status.inactive]
+de = "nicht gestartet"
+en = "not launched"
+
+[kern.status.grating_order]
+de = "Gitterordnung nicht ausbreitungsfähig"
+en = "grating order does not propagate"
+
+[kern.status.stopped_unknown]
+de = "gestoppt (Grund unbekannt, numpy)"
+en = "stopped (reason unknown, numpy)"
+
+[kern.status.unknown]
+de = "Status {status}"
+en = "Status {status}"
+
+[kern.status.at_surface]
+de = "{status} an Fläche {surface}"
+en = "{status} at surface {surface}"
+
+# K9a (Gitter, ABCD-Fläche), kern/ERGEBNIS_K9A.md
+
+[kern.params_invalid]
+de = "Fläche {surface}: Gitter- bzw. ABCD-Parameter müssen endliche Zahlen sein."
+en = "Surface {surface}: grating or ABCD parameters must be finite numbers."
+
+[kern.params_shape]
+de = "Gitter- bzw. ABCD-Parameter haben nicht die erwartete Form (8 Werte je Fläche)."
+en = "Grating or ABCD parameters do not have the expected shape (8 values per surface)."
+
+[kern.wavelength_count]
+de = "Anzahl der Wellenlängen passt nicht zum System."
+en = "The number of wavelengths does not match the system."
+
+[kern.wavelength_invalid]
+de = "Eine Wellenlänge ist ungültig (nicht positiv oder keine Zahl)."
+en = "A wavelength is invalid (not positive or not a number)."
+
+[kern.grating_wavelength]
+de = "Fläche {surface}: Ein Gitter braucht die Wellenlängen des Systems."
+en = "Surface {surface}: a grating needs the wavelengths of the system."
+
+[kern.abcd_opd]
+de = "Fläche {surface} ist eine ABCD-Fläche: Ihre Phase ist unbekannt, deshalb gibt es keine Wellenfront- oder OPD-Auswertung (wie Zemax). Spot, Strahlfächer und Layout gehen; als Bezug für Optimierung und Quick Focus Schwerpunkt oder Hauptstrahl wählen."
+en = "Surface {surface} is an ABCD surface: its phase is unknown, so there is no wavefront or OPD evaluation (as in Zemax). Spot, ray fan and layout work; use centroid or chief ray as reference for optimization and Quick Focus."
+
+# Demo-Kern (Cargo-Feature demo, kern/moptics-py/src/demo.rs)
+[kern.demo_surfaces]
+de = "Die Demo rechnet mit höchstens {n} Flächen (ohne Objekt und Bild), dieses System hat {count}."
+en = "The demo computes at most {n} surfaces (without object and image); this system has {count}."
+
+[kern.demo_rays]
+de = "Die Demo rechnet mit höchstens {n} Strahlen je Feld und Wellenlänge, verlangt sind {count}."
+en = "The demo traces at most {n} rays per field and wavelength; {count} were requested."
+
+[kern.demo_no_kern]
+de = "Die Demo rechnet nur im Rechenkern (moptics._kern fehlt oder die numpy-Rechnung wurde verlangt)."
+en = "The demo computes only in the computing core (moptics._kern is missing or the numpy engine was requested)."

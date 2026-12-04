@@ -1,0 +1,20 @@
+# Lichtquellen des Assistenten (GUI_KONZEPT B.15.3). Wellenlängen in µm,
+# "primaer" = Index der Hauptwellenlänge. Namen im Katalog
+# i18n/assistent.toml unter assistant.source.<id>. Gespeichert werden im
+# Dokument nur die Wellenlängen, nicht der Name der Quelle.
+
+[hene]
+wellenlaengen = [0.6328]
+
+[ld650]
+wellenlaengen = [0.650]
+
+[ld780]
+wellenlaengen = [0.780]
+
+[ndyag]
+wellenlaengen = [1.064]
+
+[visible]
+wellenlaengen = [0.4861327, 0.5875618, 0.6562725]
+primaer = 1

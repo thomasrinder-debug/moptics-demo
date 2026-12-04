@@ -1,0 +1,9 @@
+# Szene der 3D-Ansicht (moptics/design/scene3d.py). Je Schlüssel de und en.
+
+[scene3d.no_model]
+de = "Kein Rechenmodell."
+en = "No optical model."
+
+[scene3d.unknown_pattern]
+de = "Unbekanntes Strahlmuster: {pattern}"
+en = "Unknown ray pattern: {pattern}"

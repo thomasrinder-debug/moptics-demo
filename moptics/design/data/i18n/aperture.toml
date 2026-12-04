@@ -1,0 +1,25 @@
+# Flächenapertur (moptics/design/aperture.py, build.py). Je Schlüssel de und en.
+
+[aperture.kind_unknown]
+de = "Aperturform {value} unbekannt, erlaubt: {allowed}"
+en = "Unknown aperture type {value}, allowed: {allowed}"
+
+[aperture.radii]
+de = "Flächenapertur: Es muss 0 ≤ Innenradius < Außenradius gelten."
+en = "Surface aperture: 0 ≤ minimum radius < maximum radius is required."
+
+[aperture.half_widths]
+de = "Flächenapertur: Halbbreite und Halbhöhe müssen positiv sein."
+en = "Surface aperture: half width and half height must be positive."
+
+[aperture.decenter]
+de = "Flächenapertur: Die Dezentrierung muss endlich sein."
+en = "Surface aperture: the decenter must be finite."
+
+[aperture.approx]
+de = "Fläche {row}: Ellipse und dezentrierte Apertur rechnet der Kern noch nicht; gerechnet wird mit dem umschließenden Rechteck bzw. Kreis."
+en = "Surface {row}: elliptical and decentered apertures are not yet traced by the kernel; the enclosing rectangle or circle is used."
+
+[aperture.undo]
+de = "Flächenapertur Fläche {row}"
+en = "Surface aperture, surface {row}"

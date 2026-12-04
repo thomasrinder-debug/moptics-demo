@@ -1,0 +1,82 @@
+# Meldungen beim Auflösen der Lösungen (moptics/design/solve.py).
+# Je Schlüssel de und en; Begriffe nach glossar.toml.
+
+[solve.field_angle_needs_infinite]
+de = "Feldwinkel verlangt ein Objekt im Unendlichen (Dicke OBJ = inf); gerechnet wird mit Objekthöhen."
+en = "Field angles require an object at infinity (thickness OBJ = inf). Object heights are used instead."
+
+[solve.object_height_needs_finite]
+de = "Objekthöhen verlangen ein endliches Objekt; gerechnet wird mit Feldwinkeln."
+en = "Object heights require an object at a finite distance. Field angles are used instead."
+
+[solve.na_needs_finite]
+de = "Aperturtyp NA verlangt ein endliches Objekt."
+en = "Aperture type NA requires an object at a finite distance."
+
+[solve.aperture_value_positive]
+de = "Der Wert der Apertur muss positiv sein."
+en = "The aperture value must be positive."
+
+[solve.pickup_missing]
+de = "Pickup-Quelle {source} existiert nicht mehr."
+en = "The {g:pickup} source {source} no longer exists."
+
+[solve.pickup_order]
+de = "Pickup nur von einer früheren Fläche."
+en = "A pickup can only refer to an earlier surface."
+
+[solve.glass_not_found]
+de = "Glas {name} in {catalogs} nicht gefunden."
+en = "Glass {name} not found in {catalogs}."
+
+[solve.f_standard_only]
+de = "Lösung F nur bei Standardflächen."
+en = "Solve F only works on standard surfaces."
+
+[solve.f_needs_aperture]
+de = "Lösung F braucht die Öffnung (Fläche hinter der Blende oder EPD bei Objekt ∞); Radius bleibt beim letzten Wert."
+en = "Solve F needs the aperture (a surface behind the stop, or EPD with the object at ∞). The radius keeps its last value."
+
+[solve.f_undetermined]
+de = "Lösung F ist hier unbestimmt (Randstrahl in der Achse, Blendenzahl 0 oder kein Brechzahlsprung)."
+en = "Solve F is undetermined here (marginal ray on the axis, f-number 0 or no change of refractive index)."
+
+[solve.m_needs_aperture]
+de = "Lösung M mit Höhe ≠ 0 braucht die Öffnung (Aperturtyp EPD, FLOAT oder NA, Fläche hinter der Blende); Dicke bleibt beim letzten Wert."
+en = "Solve M with height ≠ 0 needs the aperture (aperture type EPD, FLOAT or NA, a surface behind the stop). The thickness keeps its last value."
+
+[solve.m_parallel]
+de = "Randstrahl läuft parallel zur Achse; Lösung M ist unbestimmt."
+en = "The marginal ray runs parallel to the axis. Solve M is undetermined."
+
+[solve.infinite_thickness]
+de = "Unendliche Dicke ist nur beim Objekt erlaubt."
+en = "Infinite thickness is only allowed for the object."
+
+[solve.tilted_note]
+de = "Paraxialrechnung und Lösungen M, F ohne Kippungen und Dezentrierungen (wie Zemax)."
+en = "The paraxial calculation and solves M, F ignore tilts and decenters (as in Zemax)."
+
+[solve.tilt_source_missing]
+de = "Tilt/Decenter nach der Fläche: Quelle {source} fehlt oder liegt dahinter."
+en = "Tilt/decenter after the surface: source {source} is missing or lies behind it."
+
+[solve.e_needs_height]
+de = "Lösung E braucht eine Höhe oder einen festen Halbdurchmesser (U); Dicke bleibt beim letzten Wert."
+en = "Solve E needs a height or a fixed {g:semi_diameter} (U). The thickness keeps its last value."
+
+[solve.e_surface_too_small]
+de = "Lösung E: Fläche reicht nicht bis h = {h:g} mm."
+en = "Solve E: the surface does not reach h = {h:g} mm."
+
+[solve.float_needs_sd]
+de = "Aperturtyp FLOAT braucht einen Halbdurchmesser (U) an der Blende."
+en = "Aperture type FLOAT needs a {g:semi_diameter} (U) at the stop."
+
+[solve.stop_in_image]
+de = "Blende liegt in einem Bild des Objektpunkts."
+en = "The stop lies in an image of the object point."
+
+[solve.ep_infinite]
+de = "Eintrittspupille im Unendlichen (telezentrisch); EPD ist nicht anwendbar."
+en = "The {g:entrance_pupil} is at infinity (telecentric). EPD cannot be used."

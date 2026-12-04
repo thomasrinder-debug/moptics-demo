@@ -1,0 +1,41 @@
+# moptics Designer Demo: Python-Quellen mit dem Rechenkern als Binärdatei
+# (moptics/_kern.pyd, Windows x64, abi3 für Python ≥ 3.11). Kein Rust nötig.
+#   python -m pip install -e .[gui]
+#   python -m moptics.gui
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "moptics-demo"
+version = "0.1.0"
+description = "moptics Designer Demo: Optikdesign mit sequentieller Strahldurchrechnung (höchstens 6 Flächen)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE.txt" }
+authors = [{ name = "Thomas Rinder", email = "thomas.rinder@haw-kiel.de" }]
+classifiers = [
+    "License :: Other/Proprietary License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = ["numpy>=1.26", "matplotlib>=3.8", "scipy>=1.11"]
+
+[project.optional-dependencies]
+gui = ["PySide6-Essentials>=6.8", "vtk>=9.3", "pyvista>=0.44",
+       "pyvistaqt>=0.11", "QtPy>=2.4"]
+test = ["pytest", "pytest-qt"]
+
+[project.gui-scripts]
+moptics-designer = "moptics.gui.app:main"
+
+[tool.setuptools.packages.find]
+include = ["moptics*"]
+
+[tool.setuptools.package-data]
+moptics = ["_kern*.pyd", "data/glass/*.agf", "design/data/*.toml",
+           "design/data/i18n/*.toml", "gui/uebersetzung/*.qm"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

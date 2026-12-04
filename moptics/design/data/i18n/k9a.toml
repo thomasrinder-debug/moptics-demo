@@ -1,0 +1,26 @@
+# Beugungsgitter und ABCD-Fläche im Designer (Kern K9a).
+# Je Schlüssel de und en.
+
+[k9a.grating_paraxial]
+de = "Fläche {row} ist ein Gitter: Paraxialwerte (Brennweite, Pupillen, Lösungen) gelten wie in Zemax nur für die Grundfläche, ohne die Ablenkung durch das Gitter."
+en = "Surface {row} is a grating: paraxial values (focal length, pupils, solves) apply to the base surface only, without the grating deflection, as in Zemax."
+
+[k9a.abcd_xy]
+de = "Fläche {row}: ABCD-Matrix in x und y verschieden; Paraxialwerte gelten für y."
+en = "Surface {row}: ABCD matrix differs in x and y; paraxial values apply to y."
+
+[k9a.abcd_numpy]
+de = "Gitter und ABCD-Flächen rechnet nur der Rechenkern; ohne Kern gibt es dafür keine Strahlen."
+en = "Gratings and ABCD surfaces are computed only by the computing core; without it there are no rays."
+
+[k9a.no_coefficients]
+de = "Bildfehlerkoeffizienten gibt es nicht für Systeme mit Gitter oder ABCD-Fläche."
+en = "Aberration coefficients are not available for systems with a grating or an ABCD surface."
+
+[ray_status.grating_order]
+de = "Fläche {row} (Gitter): {n} von {total} Strahlen in Feld {field}, Wellenlänge {wave} ({wl} µm) finden keine ausbreitungsfähige Beugungsordnung (|n sin θ + MλT| > n′) und fehlen im Spot und Layout."
+en = "Surface {row} (grating): {n} of {total} rays in field {field}, wavelength {wave} ({wl} µm) find no propagating diffraction order (|n sin θ + MλT| > n′) and are missing from spot and layout."
+
+[k9a.undo_params]
+de = "Parameter von Fläche {row}"
+en = "Parameters of surface {row}"

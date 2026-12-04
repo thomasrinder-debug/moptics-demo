@@ -1,0 +1,85 @@
+# Optimierung und Quick Focus (moptics/design/optimize.py).
+# Je Schlüssel de und en; Begriffe nach glossar.toml.
+
+# --- Zielgrößen und Variablenarten -------------------------------------------
+[optimize.operand.efl]
+de = "Brennweite f′ (mm)"
+en = "Focal length f′ (mm)"
+
+[optimize.operand.image_distance]
+de = "Paraxialer Bildabstand hinter der letzten Fläche (mm)"
+en = "Paraxial image distance behind the last surface (mm)"
+
+[optimize.operand.fno]
+de = "Blendenzahl bildseitig"
+en = "Image-space {g:f_number}"
+
+[optimize.operand.amag]
+de = "Winkelvergrößerung Γ (afokal)"
+en = "Angular magnification Γ (afocal)"
+
+[optimize.operand.thickness]
+de = "Dicke hinter Fläche (mm)"
+en = "Thickness behind surface (mm)"
+
+[optimize.kind.curvature]
+de = "Krümmung 1/R (1/mm)"
+en = "Curvature 1/R (1/mm)"
+
+[optimize.kind.thickness]
+de = "Dicke (mm)"
+en = "Thickness (mm)"
+
+[optimize.kind.conic]
+de = "Konik"
+en = "Conic constant"
+
+[optimize.kind.power]
+de = "Brechkraft 1/f′ (1/mm)"
+en = "Power 1/f′ (1/mm)"
+
+# --- Meldungen ---------------------------------------------------------------
+[optimize.solves_fixed]
+de = "{n} Lösung(en) M/P/F/E bleiben während der Optimierung fest und werden danach neu aufgelöst."
+en = "{n} solve(s) M/P/F/E stay fixed during the optimisation and are resolved again afterwards."
+
+[optimize.needs_kern]
+de = "Optimierung und Quick Focus brauchen den Rechenkern (moptics._kern)."
+en = "Optimisation and Quick Focus need the computing core (moptics._kern)."
+
+[optimize.tilted_k7]
+de = "Optimierung und Quick Focus gekippter oder dezentrierter Systeme folgen mit Kern-Schritt K7."
+en = "Optimisation and Quick Focus of tilted or decentred systems will follow with core step K7."
+
+[optimize.has_errors]
+de = "Das System hat Fehler; erst beheben."
+en = "The system has errors. Fix them first."
+
+[optimize.no_variables]
+de = "Keine Variablen. Zellen mit F8 als Variable markieren."
+en = "No variables. Mark cells as variables with F8."
+
+[optimize.empty_merit]
+de = "Zielfunktion leer: RMS-Spot oder Zielgrößen angeben."
+en = "The merit function is empty. Enter the RMS spot or targets."
+
+[optimize.global_note]
+de = "Globale Suche: {runs} Läufe, bester aus Start {start}."
+en = "Global search: {runs} runs, best from start {start}."
+
+# --- Rückgängig-Schritte -----------------------------------------------------
+[optimize.undo.optimize]
+de = "Optimierung"
+en = "Optimisation"
+
+[optimize.undo.quick_focus]
+de = "Quick Focus"
+en = "Quick Focus"
+
+[optimize.kind.grating_t]
+de = "Linien pro µm T"
+en = "Lines per µm T"
+
+[optimize.kind.grating_order]
+de = "Beugungsordnung M"
+en = "Diffraction order M"

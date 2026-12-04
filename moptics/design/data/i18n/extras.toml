@@ -1,0 +1,9 @@
+# Zusatzanalysen (moptics/design/extras.py). Je Schlüssel de und en.
+
+[extras.no_model]
+de = "Kein Rechenmodell."
+en = "No optical model."
+
+[extras.ray_not_launched]
+de = "Strahl lässt sich nicht starten (Strahlzielung)"
+en = "The ray cannot be launched (ray aiming)"

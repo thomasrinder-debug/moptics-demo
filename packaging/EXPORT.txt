@@ -1,0 +1,3 @@
+Export aus TOL/moptics (packaging/export_repo.py).
+Profil: demo
+Glaskataloge: SCHOTT.agf -> SCHOTT.agf, EYE.agf -> EYE.agf

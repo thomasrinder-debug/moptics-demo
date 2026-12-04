@@ -1,0 +1,206 @@
+# Eingabefehler und Namen der Rückgängig-Schritte (moptics/design/document.py).
+# Je Schlüssel de und en; Begriffe nach glossar.toml.
+
+# --- Systemdaten -------------------------------------------------------------
+[document.aperture_type_unknown]
+de = "Aperturtyp {value} unbekannt; erlaubt: {allowed}."
+en = "Aperture type {value} is unknown. Allowed: {allowed}."
+
+[document.field_type_unknown]
+de = "Feldtyp {value} unbekannt."
+en = "Field type {value} is unknown."
+
+[document.ray_aiming_unknown]
+de = "Strahlzielung {value} unbekannt."
+en = "Ray aiming {value} is unknown."
+
+[document.fields_count]
+de = "Es sind 1 bis 12 Felder erlaubt."
+en = "1 to 12 fields are allowed."
+
+[document.wavelengths_count]
+de = "Es sind 1 bis 12 Wellenlängen erlaubt."
+en = "1 to 12 wavelengths are allowed."
+
+[document.primary_out_of_range]
+de = "Hauptwellenlänge außerhalb der Liste."
+en = "The primary wavelength is outside the list."
+
+[document.reference_positive]
+de = "Abstand der Bezugsebene muss positiv sein."
+en = "The distance of the reference plane must be positive."
+
+# --- Struktur ----------------------------------------------------------------
+[document.unknown_column]
+de = "Unbekannte Spalte {column}."
+en = "Unknown column {column}."
+
+[document.no_row_id]
+de = "Keine Fläche mit ID {id}."
+en = "No surface with ID {id}."
+
+[document.no_stop]
+de = "Keine Blende (STO) gesetzt."
+en = "No stop (STO) set."
+
+[document.need_obj_ima]
+de = "Ein System braucht mindestens OBJ und IMA."
+en = "A system needs at least OBJ and IMA."
+
+[document.ids_not_unique]
+de = "Flächen-IDs sind nicht eindeutig."
+en = "Surface IDs are not unique."
+
+[document.one_stop]
+de = "Genau eine Fläche muss die Blende (STO) sein."
+en = "Exactly one surface must be the stop (STO)."
+
+[document.obj_ima_stop]
+de = "OBJ und IMA können nicht die Blende sein."
+en = "OBJ and IMA cannot be the stop."
+
+[document.kind_unknown]
+de = "Flächentyp {kind} unbekannt."
+en = "Surface type {kind} is unknown."
+
+[document.cb_obj_ima]
+de = "OBJ und IMA können kein Coordinate Break sein."
+en = "OBJ and IMA cannot be a coordinate break."
+
+[document.cb_stop]
+de = "Ein Coordinate Break kann nicht die Blende sein."
+en = "A coordinate break cannot be the stop."
+
+[document.cb_glass]
+de = "Ein Coordinate Break hat kein Glas."
+en = "A coordinate break has no glass."
+
+[document.cb_tilt_tab]
+de = "Ein Coordinate Break hat keinen Reiter Tilt/Decenter."
+en = "A coordinate break has no Tilt/Decenter tab."
+
+[document.order_value]
+de = "Reihenfolge (order) ist 0 oder 1."
+en = "The order is 0 or 1."
+
+[document.mirror_obj_ima]
+de = "OBJ und IMA können kein Spiegel sein."
+en = "OBJ and IMA cannot be a mirror."
+
+[document.mirror_standard]
+de = "Spiegel (MIRROR) nur auf Standard- und Gitterflächen."
+en = "Mirrors (MIRROR) only on standard and grating surfaces."
+
+[document.after_mode_unknown]
+de = "Art {mode} für Tilt nach der Fläche unbekannt."
+en = "Mode {mode} for the tilt after the surface is unknown."
+
+[document.obj_tilt]
+de = "OBJ hat keinen Reiter Tilt/Decenter."
+en = "OBJ has no Tilt/Decenter tab."
+
+[document.nothing_to_undo]
+de = "Nichts rückgängig zu machen."
+en = "Nothing to undo."
+
+[document.nothing_to_redo]
+de = "Nichts zu wiederholen."
+en = "Nothing to redo."
+
+# --- Eingaben ----------------------------------------------------------------
+[document.infinite_thickness]
+de = "Unendliche Dicke ist nur beim Objekt erlaubt."
+en = "Infinite thickness is only allowed for the object."
+
+[document.focal_zero]
+de = "Brennweite 0 ist nicht zulässig."
+en = "A focal length of 0 is not allowed."
+
+[document.solve_not_allowed]
+de = "Lösung {code} ist in der Spalte {column} nicht erlaubt."
+en = "Solve {code} is not allowed in the column {column}."
+
+[document.pickup_order]
+de = "Pickup nur von einer früheren Fläche."
+en = "A pickup can only refer to an earlier surface."
+
+[document.m_on_image]
+de = "IMA hat keine Dicke zum Lösen."
+en = "IMA has no thickness to solve."
+
+[document.m_on_object]
+de = "Die Objektdicke lässt sich nicht mit M lösen."
+en = "The object thickness cannot be solved with M."
+
+[document.tilt_pickup_order]
+de = "Pickup nur von dieser oder einer früheren Fläche."
+en = "A pickup can only refer to this or an earlier surface."
+
+[document.sd_positive]
+de = "Halbdurchmesser muss positiv sein."
+en = "The semi-diameter must be positive."
+
+[document.insert_range]
+de = "Einfügen nur zwischen OBJ und IMA."
+en = "Rows can only be inserted between OBJ and IMA."
+
+[document.delete_obj_ima]
+de = "OBJ und IMA lassen sich nicht löschen."
+en = "OBJ and IMA cannot be deleted."
+
+[document.delete_min]
+de = "Mindestens eine Fläche zwischen OBJ und IMA."
+en = "At least one surface is needed between OBJ and IMA."
+
+[document.unknown_system_key]
+de = "Unbekannte Systemangabe {name}."
+en = "Unknown system setting {name}."
+
+# --- Rückgängig-Schritte -----------------------------------------------------
+[document.undo.set_value]
+de = "{column} {row}"
+en = "{column} {row}"
+
+[document.undo.set_solve]
+de = "Lösung {column} {row}"
+en = "Solve {column} {row}"
+
+[document.undo.comment]
+de = "Kommentar {row}"
+en = "Comment {row}"
+
+[document.undo.kind]
+de = "Typ {row}"
+en = "Type {row}"
+
+[document.undo.order]
+de = "Order {row}"
+en = "Order {row}"
+
+[document.undo.tilt]
+de = "Tilt/Decenter {row}"
+en = "Tilt/decenter {row}"
+
+[document.undo.semi_diameter]
+de = "Halbdurchmesser {row}"
+en = "Semi-diameter {row}"
+
+[document.undo.stop]
+de = "Blende auf {index}"
+en = "Stop on {index}"
+
+[document.undo.insert_row]
+de = "Zeile {index} einfügen"
+en = "Insert row {index}"
+
+[document.undo.delete_row]
+de = "Zeile {index} löschen"
+en = "Delete row {index}"
+
+[document.undo.system]
+de = "Systemdaten"
+en = "System data"
+
+[document.undo.title]
+de = "Titel"
+en = "Title"
