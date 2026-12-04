@@ -1,203 +1,172 @@
+**English** · [Deutsch](README.de.md)
+
 # moptics Designer Demo
 
-**Optikdesign am PC: Linsen, Spiegel und Blenden in eine Tabelle eintragen
-und sofort sehen, was das Licht macht.**
+**Ray tracing and optical design for teaching and the optics lab. For Windows, free of charge.**
 
-![Hauptfenster: Linse mit 90°-Faltspiegel, Layout, Spotdiagramm und Kenngrößen](docs/bilder/hauptfenster.png)
+[![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6)](https://github.com/thomasrinder-debug/moptics-demo/releases/latest)
+[![Release](https://img.shields.io/github/v/release/thomasrinder-debug/moptics-demo?include_prereleases&label=release)](https://github.com/thomasrinder-debug/moptics-demo/releases/latest)
+[![License: free use, all rights reserved](https://img.shields.io/badge/license-free%20use-lightgrey)](LICENSE.txt)
 
-moptics rechnet echte Strahlen durch Ihr System, Fläche für Fläche nach dem
-Brechungsgesetz, in drei Dimensionen und für mehrere Wellenlängen. Jede
-Änderung im Linsen-Editor rechnet das Programm sofort neu: Radius ändern,
-und Layout, Spotdiagramm und Brennweite stehen nach Sekundenbruchteilen
-neu da. Der Rechenkern ist in Rust geschrieben.
+![White light through a 60° prism made of N-BK7: the 3D view shows the dispersion](docs/bilder/hero.gif)
 
-Autor: Prof. Dr.-Ing. Thomas Rinder, HAW Kiel
-([thomas.rinder@haw-kiel.de](mailto:thomas.rinder@haw-kiel.de))
+<p align="center">
+  <a href="https://github.com/thomasrinder-debug/moptics-demo/releases/latest"><img src="https://img.shields.io/badge/Download%20setup-Windows%20x64-0078D6?style=for-the-badge" alt="Download setup for Windows x64"></a>
+</p>
 
-**[Installationsprogramm herunterladen](https://github.com/thomasrinder-debug/moptics-demo/releases/latest)**
-(Windows 10/11, x64) · *English version below.*
+Enter lenses, mirrors, prisms and gratings in a table, and moptics traces
+real rays through them: surface by surface with Snell's law, in three
+dimensions and for several wavelengths. Every change in the table is
+recalculated at once, so you see right away what a different radius, glass
+or tilt does to the image. I wrote the program for my optics lectures and
+labs at HAW Kiel; this demo lets you try it on your own PC.
 
-## Was moptics kann
+## What can moptics do?
 
-### Systeme in 3D
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/bilder/f_tabelle.png" alt="Lens data editor with an achromat">
+<p><b>Lens table.</b> Radius, thickness, glass, conic constant, tilt and
+decentre in one table, with solves for marginal ray height and an
+undo for every step. The handling follows common optical design
+programs.</p>
+</td>
+<td width="50%" valign="top">
+<img src="docs/bilder/f_3d.png" alt="3D views of a Newtonian telescope, fold mirror, achromat and off-axis parabola">
+<p><b>Layout in 2D and 3D.</b> Section drawing and a 3D view you can rotate
+with the mouse, coloured by field or wavelength, exported as PNG. Tilted and
+decentred elements are entered with coordinate breaks.</p>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<img src="docs/bilder/f_spot_fan.png" alt="Spot diagram and ray fan of the achromat">
+<p><b>Spot diagram and ray aberrations.</b> RMS and GEO radius with the Airy
+disk, ray fans, distortion, lateral and longitudinal colour, and the
+first-order data: focal lengths, cardinal points, pupils, f-number.</p>
+</td>
+<td valign="top">
+<img src="docs/bilder/f_parameterkurve.png" alt="Parameter curve: image height over the radius of the first surface">
+<p><b>Parameter curves (universal plot).</b> Vary any value of the table over a range and plot
+a result against it, for example the ray height in the image plane against a
+radius. The values can be saved as CSV.</p>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<img src="docs/bilder/f_gitter.png" alt="Transmission grating with a lens behind it">
+<p><b>Gratings and ABCD surfaces.</b> Transmission and reflection gratings
+in any diffraction order, the Littrow mount, and ABCD surfaces for elements
+that are described only by their paraxial matrix.</p>
+</td>
+<td valign="top">
+<img src="docs/bilder/f_assistent.png" alt="Assistant: choose a task">
+<p><b>Assistant for beginners.</b> Starting systems from a few key data:
+collimator for a laser diode, focusing lens, achromat, Keplerian and
+Galilean telescope, magnifier, Newtonian telescope.</p>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<img src="docs/bilder/f_glaskarte.png" alt="Glass map of the SCHOTT catalogue">
+<p><b>Glass map.</b> The catalogue in the Abbe diagram with the glasses of
+the system marked; click a glass for its dispersion curve. The demo includes
+the SCHOTT catalogue and an eye model.</p>
+</td>
+<td valign="top">
+<img src="docs/bilder/f_sprachen.png" alt="Menu bar in German and English">
+<p><b>English and German, fast core.</b> Switch the user interface with one
+click in the status bar. The ray tracing runs in a compiled core written in
+Rust; a typical analysis takes a few tens of milliseconds.</p>
+</td>
+</tr>
+</table>
 
-![3D-Ansicht: Achromat, Newton-Teleskop, Faltspiegel, Off-axis-Parabolspiegel](docs/bilder/3d.png)
+## Your first system in 3 minutes
 
-Linsen und Spiegel mit Kegelschnitt-Flächen (Parabel, Hyperbel, Ellipse),
-ideale Linsen, gekippte und dezentrierte Elemente über Coordinate Breaks,
-Gitter und ABCD-Flächen. Die
-3D-Ansicht lässt sich mit der Maus drehen und zoomen, als PNG speichern und
-nach Feld oder Wellenlänge einfärben.
+<table>
+<tr>
+<td width="33%" valign="top"><img src="docs/bilder/s1.png" alt="Step 1: choose a task"><p><b>1. Choose a task.</b> Install the setup, start moptics and pick <i>File → New → With the Assistant</i>, for example an achromat.</p></td>
+<td width="33%" valign="top"><img src="docs/bilder/s2.png" alt="Step 2: enter key data"><p><b>2. Enter key data.</b> Focal length, aperture, field and glasses. The assistant computes a starting system from them.</p></td>
+<td width="33%" valign="top"><img src="docs/bilder/s3.png" alt="Step 3: analyse"><p><b>3. Analyse and change.</b> Layout, spot diagram and characteristics are there at once. Change a radius and watch the spot.</p></td>
+</tr>
+</table>
 
-### Bildfehler sehen und messen
+Or open one of the examples under *File → Examples*: achromat, Newtonian
+telescope, fold mirror, off-axis parabola, gratings and more.
 
-![Spotdiagramm für drei Felder und drei Wellenlängen](docs/bilder/spotdiagramm.png)
+## For teaching
 
-Das **Spotdiagramm** zeigt für jedes Feld, wo die Strahlen in der
-Bildebene landen, mit RMS- und GEO-Radius und dem Airy-Radius als Kreis.
-Daneben stehen **Ray Fan** (Querabweichungskurven), **Bildfehler**
-(Verzeichnung, Farbquer- und Farblängsfehler) und die **Kenngrößen**:
-Brennweiten, Haupt- und Brennpunkte, Pupillen, Blendenzahl.
+moptics grew out of lectures and lab courses in technical optics. The demo
+already covers typical lab experiments:
 
-![Ray Fan: Querabweichung über der Pupillenkoordinate](docs/bilder/rayfan.png)
+- **Prism at minimum deviation.** A 60° prism made of N-BK7 is turned in the
+  beam, and the deviation δ is plotted against the angle of incidence ε₁.
+  The ray trace and the formula agree to 10⁻¹³ degrees; the refractive index
+  follows from the minimum (`examples/prisma_ablenkung.py`).
 
-![Verzeichnung, Farbquerfehler und Farblängsfehler](docs/bilder/bildfehler.png)
+  <img src="docs/bilder/l_prisma_kurve.png" width="520" alt="Deviation over the angle of incidence for a 60° prism">
 
-### Glas auswählen
+- **Diffraction grating.** The transmission grating of a typical lab
+  experiment (O7) with a lens behind it, and a reflection grating in the Littrow
+  mount, both in the example menu.
+- **Collimator for a laser diode.** Where exactly does the diode have to sit
+  behind a thick plano-convex lens, and what does a misalignment of 0.1 mm
+  do? The assistant builds the system, `examples/kollimator_dick.py` does the
+  same calculation with matrices.
+- **Matrices according to DIN 1335.** The Python library `moptics` contains
+  the transfer and refraction matrices with the sign convention of the
+  standard, so that students can check their own calculations:
 
-![Glaskarte des SCHOTT-Katalogs mit den Gläsern im System](docs/bilder/glaskarte.png)
+  ```python
+  import numpy as np
+  from moptics import GlassCatalog, din_cardinal, din_refraction, din_transfer
 
-Die **Glaskarte** trägt den Katalog im Abbe-Diagramm auf und markiert die
-Gläser des Systems; ein Klick zeigt die Dispersionskurve. Die Demo bringt
-den SCHOTT-Katalog und ein Augenmodell (EYE) mit.
+  n = GlassCatalog("SCHOTT")["N-BK7"].nd    # 1.5168
+  r, d = 5.862, 3.0                         # radius, centre thickness in mm
+  # plano-convex lens, plane side towards the diode
+  M = (din_refraction(-r, n, 1.0) @ din_transfer(d)
+       @ din_refraction(np.inf, 1.0, n))
+  print(din_cardinal(M))
+  ```
 
-### Fokussieren und Parameter variieren
+  ```text
+  M = [[1, -1.97785], [0.088161, 0.825631]]
+  f' = 11.3429 mm, f = -11.3429 mm
+  s_EF = -9.3650, s_EH = +1.9778, s_EK = +1.9778 mm
+  s_AF' = +11.3429, s_AH' = +0.0000, s_AK' = +0.0000 mm
+  ```
 
-**Quick Focus** stellt die Bildebene auf den kleinsten Spot, der
-**Schieberegler** ändert einen Wert stufenlos und zeigt die Wirkung live.
-
-![Parameterkurve: Strahlhöhe in der Bildebene über dem Radius der ersten Fläche](docs/bilder/parameterkurve.png)
-
-Die **Parameterkurve** fährt einen Wert durch einen Bereich und zeichnet
-eine Größe darüber auf, zum Beispiel die Strahlhöhe in der Bildebene über
-dem Radius der ersten Fläche. Die Werte lassen sich als CSV speichern.
-
-### Mit dem Assistenten anfangen
-
-![Assistent: Aufgabe wählen, Eckdaten eingeben, Startsystem übernehmen](docs/bilder/assistent.png)
-
-Der **Assistent** baut Startsysteme aus wenigen Eckdaten: Kollimator für eine
-Laserdiode, Fokussierlinse, Achromat, Kepler- und Galilei-Fernrohr, Lupe,
-Newton-Teleskop. Wer lieber selbst baut, schaltet oben links auf
-**Experte**.
-
-Dazu kommen ein Prüfbericht, der auf Probleme im System hinweist (Strahlen,
-die eine Fläche verfehlen, Totalreflexion, fehlende Blende), Rückgängig für
-jeden Schritt, eine Zemax-ähnliche Vorzeichenkonvention und eine deutsche
-und englische Oberfläche.
-
-## Die Grenzen der Demo
-
-Die Demo zeigt den Designer mit diesen Grenzen. Sie sind fest in den
-Rechenkern einkompiliert und gelten auch für die Python-Bibliothek:
-
-- **Höchstens 6 Flächen.** Gezählt werden alle Zeilen des Linsen-Editors außer
-  Objekt und Bild; Coordinate Breaks zählen mit.
-- **Höchstens 99 Strahlen je Feld und Wellenlänge.** Spotdiagramm, Ray Fan
-  und 3D-Ansicht richten sich danach.
-- **Keine Optimierung.** Optimieren (lokal und global) gehört zur
-  Vollversion; Quick Focus, Schieberegler und Parameterkurve sind dabei.
-- **Größere Systeme nur als Tabelle.** Dateien mit mehr Flächen lassen sich
-  öffnen und ansehen, aber nicht rechnen, ändern oder speichern.
-- **Glaskataloge:** SCHOTT und EYE.
-
-![Bertele-Objektiv mit 14 Flächen: in der Demo nur als Tabelle](docs/bilder/nur_lesen.png)
-
-## Installation
-
-**Mit dem Installationsprogramm (Windows 10/11, x64):**
-`moptics-designer-demo-<Version>-setup.exe` von der
-[Release-Seite](https://github.com/thomasrinder-debug/moptics-demo/releases/latest)
-laden und starten. Es braucht keine Adminrechte und kein Python. Weil das
-Programm nicht signiert ist, warnt Windows SmartScreen beim ersten Start:
-„Weitere Informationen“, dann „Trotzdem ausführen“. Die Prüfsumme steht in
-der `.sha256`-Datei daneben.
-
-**Aus diesem Repository (Windows x64, Python 3.11 oder neuer):**
-
-```powershell
-python -m venv .venv
-.venv\Scripts\python.exe -m pip install -e ".[gui]"
-.venv\Scripts\python.exe -m moptics.gui
-```
-
-Der Rechenkern liegt als fertige Binärdatei `moptics/_kern.pyd` bei; Rust ist
-nicht nötig. Tests: `pip install -e ".[gui,test]"`, dann `python -m pytest`.
-
-## Erste Schritte
-
-- **Datei → Beispiele:** Achromat, Newton-Teleskop, Faltspiegel,
-  Off-axis-Parabolspiegel, Beugungsgitter und andere.
-- **Datei → Neu → Mit dem Assistenten …:** Aufgabe wählen, Eckdaten eingeben,
-  Startsystem übernehmen.
-- **Sprache:** Knöpfe DE und EN unten rechts in der Statuszeile.
-- Längen in mm, Wellenlängen in µm, Winkel in Grad. Vorzeichen wie in Zemax:
-  Licht läuft in +z, Radius > 0 bei Krümmungsmittelpunkt rechts der Fläche.
-
-Die Python-Bibliothek `moptics` lässt sich auch ohne Oberfläche nutzen
-(mit denselben Grenzen); `examples/` zeigt Beispiele.
-
-## Lizenz
-
-Alle Rechte vorbehalten. Die kostenlose Nutzung ist erlaubt; Veränderung und
-Weitergabe nicht. Einzelheiten in [`LICENSE.txt`](LICENSE.txt). Die
-Glaskataloge sind Daten der Hersteller, die Bibliotheken im
-Installationsprogramm (Python, Qt for Python, NumPy, SciPy, Matplotlib, VTK,
-PyVista) stehen unter ihren eigenen Lizenzen; deren Texte liegen nach der
-Installation im Programmordner unter `_internal\Lizenzen`.
-
----
-
-# moptics Designer Demo (English)
-
-**Optical design on the PC: enter lenses, mirrors and stops in a table and
-see at once what the light does.**
-
-moptics traces real rays through your system, surface by surface with
-Snell's law, in three dimensions and for several wavelengths. Every change
-in the lens data editor is recalculated immediately: change a radius, and
-layout, spot diagram and focal length are updated within a fraction of a
-second. The ray-tracing core is written in Rust. The screenshots above show the German user
-interface; switch to English with the EN button in the status bar.
-
-Author: Prof. Dr.-Ing. Thomas Rinder, HAW Kiel (Kiel University of Applied
-Sciences, Germany)
-
-**[Download the installer](https://github.com/thomasrinder-debug/moptics-demo/releases/latest)**
-(Windows 10/11, x64)
-
-## Features
-
-- **Systems in 3D:** lenses and mirrors with conic surfaces, ideal
-  lenses, tilted and decentred elements via coordinate breaks, gratings and ABCD surfaces. The
-  3D view rotates and zooms with the mouse and exports to PNG.
-- **Image quality:** spot diagram with RMS, GEO and Airy radius, ray fans,
-  distortion, lateral and longitudinal colour, first-order data (focal
-  lengths, cardinal points, pupils, f-number).
-- **Glass map:** the catalogue in the Abbe diagram with the glasses of the
-  system marked; click for the dispersion curve. The demo includes SCHOTT and
-  an eye model (EYE).
-- **Focusing and parameters:** Quick Focus, sliders with live update, and
-  parameter curves with CSV export.
-- **Assistant:** starting systems from a few key data: collimator for a
-  laser diode, focusing lens, achromat, Keplerian and Galilean telescope,
-  magnifier, Newtonian telescope. Switch to **Expert** to build your own.
-- System check report, undo for every step, Zemax-like sign convention,
-  German and English user interface.
+  <img src="docs/bilder/l_kollimator.png" width="620" alt="Collimator with a thick lens">
 
 ## Limits of the demo
 
-The limits are compiled into the ray-tracing core and also apply to the
-Python library:
+The demo is meant for getting to know the program and for small systems in
+teaching. The limits are compiled into the ray-tracing core and also apply
+when you use the Python library:
 
-- **At most 6 surfaces.** All rows of the lens data editor count except
-  object and image; coordinate breaks count.
-- **At most 99 rays per field and wavelength.** Spot diagram, ray fan and
-  3D view adapt to this.
-- **No optimisation.** Local and global optimisation belong to the full
-  version; Quick Focus, sliders and parameter curves are included.
-- **Larger systems as a table only.** Files with more surfaces can be opened
-  and viewed, but not analysed, changed or saved.
-- **Glass catalogues:** SCHOTT and EYE.
+- **At most 6 surfaces**, not counting object and image; coordinate breaks
+  count. That is enough for single lenses, achromats, prisms, gratings,
+  telescopes with mirrors and many lab setups.
+- **At most 99 rays per field and wavelength.** Spot diagram, ray fan and 3D
+  view adapt to this.
+- **No optimisation.** Quick Focus, sliders and parameter curves are
+  included; local and global optimisation belong to the full version.
+- **Larger systems as a table only.** Files with more surfaces open with a
+  notice; you can look at the table, but not analyse, change or save it.
+- **Glass catalogues:** SCHOTT and an eye model (EYE).
+
+<img src="docs/bilder/nur_lesen.png" width="620" alt="A lens with 14 surfaces opens in the demo as a table only">
 
 ## Installation
 
-**Installer (Windows 10/11, x64):** download
+**Setup (Windows 10/11, x64):** download
 `moptics-designer-demo-<version>-setup.exe` from the
 [release page](https://github.com/thomasrinder-debug/moptics-demo/releases/latest)
 and run it. No administrator rights and no Python needed. The program is not
-signed, so Windows SmartScreen warns on first start: "More info", then
-"Run anyway". The checksum is in the `.sha256` file next to it.
+signed, so Windows SmartScreen warns on the first start: click *More info*,
+then *Run anyway*. The checksum is in the `.sha256` file next to it.
 
 **From this repository (Windows x64, Python 3.11 or later):**
 
@@ -208,11 +177,21 @@ python -m venv .venv
 ```
 
 The ray-tracing core ships as the binary `moptics/_kern.pyd`; Rust is not
-required.
+required. Tests: `pip install -e ".[gui,test]"`, then `python -m pytest`.
 
-## License
+Lengths are in mm, wavelengths in µm, angles in degrees. Light travels in +z;
+a radius is positive when the centre of curvature lies to the right of the
+surface.
 
-All rights reserved. Free use is permitted; modification and redistribution
-are not. See [`LICENSE.txt`](LICENSE.txt). The glass catalogues are data of
-the manufacturers; the libraries in the installer keep their own licenses
-(texts in the program folder under `_internal\Lizenzen`).
+## License and contact
+
+All rights reserved. Free use of the demo is permitted; modification and
+redistribution are not. Details in [`LICENSE.txt`](LICENSE.txt). The glass
+catalogues are data of the manufacturers; the libraries in the installer
+(Python, Qt for Python, NumPy, SciPy, Matplotlib, VTK, PyVista) keep their
+own licenses, whose texts are installed in the program folder under
+`_internal\Lizenzen`.
+
+Prof. Dr.-Ing. Thomas Rinder, HAW Kiel (Kiel University of Applied Sciences,
+Germany), [thomas.rinder@haw-kiel.de](mailto:thomas.rinder@haw-kiel.de).
+Questions, suggestions and reports of errors are welcome.
